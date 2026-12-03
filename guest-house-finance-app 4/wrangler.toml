@@ -1,0 +1,9 @@
+name = "guesthouse-accounting"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
+
+[site]
+bucket = ".next"
+
+[env.production.vars]
+NODE_VERSION = "20"
